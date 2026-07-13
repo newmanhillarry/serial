@@ -1,0 +1,6 @@
+{
+  "name": "SerialTracker - Money Management System",
+  "description": "Full-stack enterprise financial tracking system with serial number auditing, user role management, account lockout protection, and photo verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
